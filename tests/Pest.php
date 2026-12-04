@@ -1,3 +1,5 @@
 <?php
 
-uses(JeffersonGoncalves\Filament\DomternalEditorField\Tests\TestCase::class)->in('Feature');
+use JeffersonGoncalves\Filament\DomternalEditorField\Tests\TestCase;
+
+uses(TestCase::class)->in(__DIR__);
