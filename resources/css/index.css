@@ -1,0 +1,15 @@
+@import '@domternal/theme';
+
+.fi-fo-domternal-editor {
+    --dm-accent: var(--primary-600);
+    --dm-accent-hover: var(--primary-500);
+}
+
+.fi-fo-domternal-editor .dm-editor,
+.fi-fo-domternal-editor .ProseMirror {
+    min-height: var(--fi-domternal-min-height, 16rem);
+}
+
+.fi-fo-domternal-editor.is-invalid .dm-editor {
+    --dm-border-color: var(--danger-600);
+}
