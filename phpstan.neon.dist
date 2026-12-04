@@ -1,4 +1,12 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
 parameters:
     level: 5
     paths:
         - src
+    tmpDir: build/phpstan
+    # Larastan cannot resolve package view namespaces registered at runtime
+    ignoreErrors:
+        - identifier: property.defaultValue
+          path: src/Forms/Components/DomternalEditor.php

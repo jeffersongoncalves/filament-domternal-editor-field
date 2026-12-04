@@ -2,10 +2,12 @@
 
 namespace JeffersonGoncalves\Filament\DomternalEditorField\Tests;
 
-use JeffersonGoncalves\Filament\DomternalEditorField\Tests\Fixtures\TestPanelProvider;
-use JeffersonGoncalves\Filament\DomternalEditorField\DomternalEditorFieldServiceProvider;
+use BladeUI\Heroicons\BladeHeroiconsServiceProvider;
+use BladeUI\Icons\BladeIconsServiceProvider;
 use Filament\FilamentServiceProvider;
+use Filament\Forms\FormsServiceProvider;
 use Filament\Support\SupportServiceProvider;
+use JeffersonGoncalves\Filament\DomternalEditorField\DomternalEditorFieldServiceProvider;
 use Livewire\LivewireServiceProvider;
 use Orchestra\Testbench\TestCase as Orchestra;
 
@@ -14,22 +16,18 @@ abstract class TestCase extends Orchestra
     protected function getPackageProviders($app): array
     {
         return [
+            BladeIconsServiceProvider::class,
+            BladeHeroiconsServiceProvider::class,
             LivewireServiceProvider::class,
             SupportServiceProvider::class,
+            FormsServiceProvider::class,
             FilamentServiceProvider::class,
-            TestPanelProvider::class,
             DomternalEditorFieldServiceProvider::class,
         ];
     }
 
-    protected function getEnvironmentSetUp($app): void
+    protected function defineEnvironment($app): void
     {
-        config()->set('database.default', 'testing');
-        config()->set('database.connections.testing', [
-            'driver' => 'sqlite',
-            'database' => ':memory:',
-            'prefix' => '',
-        ]);
-        config()->set('app.key', 'base64:'.base64_encode(random_bytes(32)));
+        $app['config']->set('app.key', 'base64:'.base64_encode(random_bytes(32)));
     }
 }
