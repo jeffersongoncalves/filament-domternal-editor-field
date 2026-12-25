@@ -9,22 +9,22 @@ importers:
   .:
     devDependencies:
       '@domternal/core':
-        specifier: ^1.8.2
-        version: 1.8.2
+        specifier: ^1.8.3
+        version: 1.8.3
       '@domternal/theme':
-        specifier: ^1.8.2
-        version: 1.8.2
+        specifier: ^1.8.3
+        version: 1.8.3
       '@domternal/vanilla':
-        specifier: ^1.8.2
-        version: 1.8.2(@domternal/core@1.8.2)
+        specifier: ^1.8.3
+        version: 1.8.3(@domternal/core@1.8.3)
       esbuild:
         specifier: ^0.28.2
         version: 0.28.2
 
 packages:
 
-  '@domternal/core@1.8.2':
-    resolution: {integrity: sha512-4V6Nh5JNlXA1tUxD0NxOF9pCjOcJM0HTcJ7KyVSSLaRoL9yFayoD8AT7bdnG9IFfMOVBeTbqp+3Pf1nEEUUNzA==}
+  '@domternal/core@1.8.3':
+    resolution: {integrity: sha512-Qio/9KHdxfI7iJTrJ9aotc3JIVab0piPu2IpuPzonM7f6R75OVrgvhREL+RRLlQOW9+qvzFn/B53gp35c7CHZw==}
     engines: {node: '>=22'}
     peerDependencies:
       linkedom: ^0.18.0
@@ -32,16 +32,16 @@ packages:
       linkedom:
         optional: true
 
-  '@domternal/pm@1.8.2':
-    resolution: {integrity: sha512-gy1BDK/IbfztFjbl7t+M93jIPPP/F3YekaEYCSB1BfaYJvntjNVOy26cI7vxxIGgx3xe1gUiaSEFd6o3S7Nw0Q==}
+  '@domternal/pm@1.8.3':
+    resolution: {integrity: sha512-FIGSAOwxCcugR14fDMPizxjZqVdE+8T9+Ir/8KZuiDn049JmodASRMGS/VtEMlbvKphDhzp5pftRBCmUxZMu1Q==}
     engines: {node: '>=22'}
 
-  '@domternal/theme@1.8.2':
-    resolution: {integrity: sha512-k24YeYkyfXue2/b401eYciAnslZ631BNHPMk5poB+M8QH0hExdsLovDIm9SlNxNgOEWzi3bvUqfzkf7mgF+r6w==}
+  '@domternal/theme@1.8.3':
+    resolution: {integrity: sha512-oX90xaNCHXmHq9kD5H4eIxNd2IrmBE3tIc4sZ7/oXVZqW05kFI+hsHadEYwKmBmRVyA0Eag4VsN5D14Z2iNyTQ==}
     engines: {node: '>=22'}
 
-  '@domternal/vanilla@1.8.2':
-    resolution: {integrity: sha512-RD7N22ZoIKOjz14SORHi9+qSw86k0+SMX+ggSnAGlgvcw5cnXehNU5HssCzFkHVRSp8yGcKZNVXi3N3l9odkVQ==}
+  '@domternal/vanilla@1.8.3':
+    resolution: {integrity: sha512-JjPR/hh3ptKp76sQUAkh/vBBsAKZQADC2xfMreMLJRSpqMzCGu1Ci24F0ovgpdkpXYVyrqxr1ZIZJ+ZU4sVC+g==}
     engines: {node: '>=22'}
     peerDependencies:
       '@domternal/core': '>=1.8.0 <2.0.0'
@@ -266,13 +266,13 @@ packages:
 
 snapshots:
 
-  '@domternal/core@1.8.2':
+  '@domternal/core@1.8.3':
     dependencies:
-      '@domternal/pm': 1.8.2
+      '@domternal/pm': 1.8.3
       '@floating-ui/dom': 1.8.0
       linkifyjs: 4.4.0
 
-  '@domternal/pm@1.8.2':
+  '@domternal/pm@1.8.3':
     dependencies:
       prosemirror-commands: 1.7.2
       prosemirror-dropcursor: 1.8.4
@@ -287,11 +287,11 @@ snapshots:
       prosemirror-transform: 1.12.7
       prosemirror-view: 1.44.0
 
-  '@domternal/theme@1.8.2': {}
+  '@domternal/theme@1.8.3': {}
 
-  '@domternal/vanilla@1.8.2(@domternal/core@1.8.2)':
+  '@domternal/vanilla@1.8.3(@domternal/core@1.8.3)':
     dependencies:
-      '@domternal/core': 1.8.2
+      '@domternal/core': 1.8.3
 
   '@esbuild/aix-ppc64@0.28.2':
     optional: true
