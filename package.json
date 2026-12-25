@@ -6,9 +6,9 @@
         "dev": "node bin/build.js --dev"
     },
     "devDependencies": {
-        "@domternal/core": "^1.8.2",
-        "@domternal/theme": "^1.8.2",
-        "@domternal/vanilla": "^1.8.2",
+        "@domternal/core": "^1.8.3",
+        "@domternal/theme": "^1.8.3",
+        "@domternal/vanilla": "^1.8.3",
         "esbuild": "^0.28.2"
     }
 }
